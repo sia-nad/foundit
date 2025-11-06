@@ -225,7 +225,7 @@ Admin login to get JWT token.
   "token_type": "bearer",
   "admin": {
     "name": "Campus Admin",
-    "email": "admin@campus.edu",
+    "email": "pus.edu",
     "organization": "Campus IT"
   }
 }

@@ -3,8 +3,10 @@ module.exports = {
     darkMode: ["class"],
     content: [
     "./src/**/*.{js,jsx,ts,tsx}",
-    "./public/index.html"
-  ],
+    "./public/index.html",
+  "./node_modules/@radix-ui/react-select/dist/*.js",
+  "./src/components/ui/**/*.{js,jsx,ts,tsx}"
+],
   theme: {
   	extend: {
   		borderRadius: {

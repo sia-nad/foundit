@@ -113,3 +113,12 @@ code {
         border-bottom-color: inherit;
     }
 }
+
+/* Fix: Radix Select dropdown not visible / not opening  
+REMOVE IF ANY ISSUES*/
+/*[data-radix-select-content] {
+  z-index: 9999 !important;
+}*/
+[data-radix-popper-content-wrapper] {
+  z-index: 9999 !important;
+}
